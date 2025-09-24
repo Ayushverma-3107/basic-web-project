@@ -1,0 +1,59 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    color: #333;
+    text-align: center;
+}
+
+
+
+.parallax {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: white;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+    font-weight: bold;
+}
+
+
+.parallax1 {
+    background-image: url('https://i.pinimg.com/474x/6f/27/cf/6f27cff8c5ed96a6ffbd758e67a5484a.jpg');
+}
+
+.parallax2 {
+    background-image: url('https://i.pinimg.com/736x/e0/9b/f8/e09bf8cf83d9e1db03884587f03d1cce.jpg');
+}
+
+.parallax3 {
+    background-image: url('https://i.pinimg.com/474x/8d/39/5a/8d395aa29328e9f5194c89aae5b3d882.jpg');
+}
+
+.content {
+    padding: 50px 20px;
+    background: white;
+}
+
+.content h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 1.2em;
+    line-height: 1.6;
+}
