@@ -1,0 +1,231 @@
+/* 🌙 THEME VARIABLES */
+:root {
+  --bg-color: #111;
+  --text-color: #f1f1f1;
+  --secondary-text: #bbb;
+  --card-bg: #222;
+  --border: #333;
+  --shadow: rgba(0, 0, 0, 0.6);
+
+  --accent-color: #f97316; /* Orange */
+  --accent-hover: #ea580c;
+  --danger-color: #ff4757;
+  --success-color: #4cd137;
+  --highlight: #1e90ff;
+
+  --radius-sm: 10px;
+  --radius-md: 15px;
+  --radius-lg: 30px;
+
+  --font-lg: 1.25rem;
+  --font-xl: 1.5rem;
+  --font-xxl: 2rem;
+}
+
+/* 🌍 BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Arial', sans-serif;
+  background: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+
+/* 🛠️ UTILITIES */
+.hidden { display: none !important; }
+.visible { display: block !important; }
+.text-center { text-align: center; }
+.mt-2 { margin-top: 20px; }
+.p-2 { padding: 20px; }
+
+.fade-in { animation: fadeIn 1s ease forwards; }
+.zoom-in { animation: zoomIn 1.5s ease forwards; }
+.reveal { opacity: 1 !important; transform: translateY(0) !important; }
+
+/* 🎴 CARD */
+.card {
+  background-color: var(--card-bg);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  box-shadow: 0 4px 8px var(--shadow);
+  border: 1px solid var(--border);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 16px var(--shadow);
+}
+
+/* 🔘 BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: var(--radius-lg);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.btn:focus {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--accent-color);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--accent-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(249, 115, 22, 0.3);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--accent-color);
+  color: var(--accent-color);
+}
+.btn-outline:hover {
+  background: rgba(249, 115, 22, 0.1);
+}
+
+/* 📌 NAVBAR */
+.navbar {
+  background: var(--card-bg);
+  padding: 15px 20px;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 4px 8px var(--shadow);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+.navbar a {
+  color: var(--text-color);
+  margin: 0 15px;
+  font-weight: bold;
+  position: relative;
+}
+.navbar a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: var(--accent-color);
+  transition: width 0.3s;
+}
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* 📖 SECTIONS */
+section {
+  padding: 80px 20px;
+  min-height: 100vh;
+  display: none;
+}
+
+section.active { 
+  display: block; 
+}
+
+#about, #resume, #skills, #portfolio, #contact, #service, #work, #blog { 
+  display: none; 
+}
+
+#about.active, #resume.active, #skills.active, #portfolio.active, #contact.active, 
+#service.active, #work.active, #blog.active { 
+  display: block; 
+}
+
+/* 🏠 HERO */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  background: linear-gradient(135deg, #111, #222);
+}
+.hero h1 {
+  font-size: var(--font-xxl);
+  margin-bottom: 10px;
+  animation: fadeIn 1s ease;
+}
+.hero p {
+  font-size: var(--font-lg);
+  color: var(--secondary-text);
+  margin-bottom: 20px;
+  animation: fadeIn 1.5s ease;
+}
+.hero .btn {
+  margin: 10px;
+  animation: fadeIn 2s ease;
+}
+
+/* 🖼️ IMAGE EFFECT */
+img {
+  max-width: 100%;
+  border-radius: var(--radius-sm);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px var(--shadow);
+}
+img:focus {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 5px;
+}
+
+/* ⚡ SKILLS */
+.skill {
+  margin: 20px 0;
+}
+.skill-bar {
+  background: #444;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  height: 10px;
+}
+.skill-fill {
+  background: var(--highlight);
+  height: 100%;
+  width: 0;
+  transition: width 2s ease-in-out;
+}
+
+/* 🎞️ ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes zoomIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* 📱 RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; }
+  .navbar a { margin: 10px 0; }
+  .hero h1 { font-size: 1.8rem; }
+  .hero p { font-size: 1rem; }
+}

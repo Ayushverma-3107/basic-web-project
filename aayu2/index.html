@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayush's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo"><span>Port</span>folio</div>
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul id="navMenu">
+        <li><a href="#" class="active" onclick="showSection('home')">HOME</a></li>
+        <li><a href="#" onclick="showSection('about')">ABOUT</a></li>
+        <li><a href="#" onclick="showSection('service')">SERVICE</a></li>
+        <li><a href="#" onclick="showSection('work')">WORK</a></li>
+        <li><a href="#" onclick="showSection('resume')">RESUME</a></li>
+        <li><a href="#" onclick="showSection('blog')">BLOG</a></li>
+        <li><a href="#" onclick="showSection('contact')">CONTACT</a></li>
+        <li class="theme-toggle">
+          <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle theme">
+            <span class="sun-icon">☀️</span>
+            <span class="moon-icon">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="main">
+    <div class="main-content">
+      <div class="info">
+        <p><span class="red">My</span> name is</p>
+        <h1>Ayush kumar verma</h1>
+        <p>and I am a <span class="highlight">B.Tech CSE Student & Aspiring Data Scientist</span></p>
+        <div class="cta-buttons">
+          <button class="btn primary-btn" onclick="showSection('contact')">Get In Touch</button>
+          <button class="btn secondary-btn" onclick="showSection('work')">View My Work</button>
+        </div>
+      </div>
+      
+      <div class="image-container">
+        <img src="ayush.jpg" alt="Ayush's Image">
+      </div>
+    </div>
+    
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm a B.Tech CSE student with a passion for coding, data analysis, and machine learning. I love to learn new technologies and apply them to real-world problems. In my free time, I enjoy writing poetry and watching anime.</p>
+    <p>Here's a little more about me:</p>
+
+    <ul>
+      <li>Hey there! I'm Ayush, a passionate and curious B.Tech Computer Science student at Gopal Narayan Singh University (GNSU). I come from a small, peaceful village called Khushdiar in Rohtas, Bihar—a place that taught me simplicity, strength, and the value of dreams.</li>
+      <li>My journey into the world of technology began with a fascination for computers and coding. I love exploring new programming languages, especially C, Python, HTML, CSS, and JavaScript. I'm also diving into the exciting realms of data analysis and machine learning.</li>
+      <li>When I'm not coding, you can find me lost in the world of anime or penning down my thoughts in poetry. I believe that creativity and technology go hand in hand, and I strive to blend both in my work.</li>
+      <li>I'm always eager to learn and grow, and I'm excited about the endless possibilities that lie ahead. Whether it's building a responsive website, analyzing data, or creating a machine learning model, I'm ready to take on new challenges.</li>
+      <li>From a young age, I've always been a thinker—often overthinking, yes, but it's this nature that makes me dive deep into everything I care about. Whether it's a line of code, a poem I'm writing, or even just a moment of silence, I tend to explore meaning in everything around me.</li>
+      <li>As the Class Representative of my batch, I've learned how to balance leadership, communication, and a lot of responsibilities. I love taking the initiative, helping others, and making sure everyone's voice is heard. But at the same time, I'm an introvert at heart. I enjoy my space, my music, my anime, and my books. I find joy in little things—writing poetry (especially love poems), dancing when no one's watching, and getting lost in the stories of cartoons or an episode of anime.</li>
+      <li>Right now, I'm diving into the world of C programming, learning functions, recursion, and problem-solving—one bug at a time. I'm also exploring web development, aiming to build clean, interactive, and creative websites. My dream? To become a Data Scientist—to uncover stories hidden in data, and build solutions that actually help people.</li>
+      <li>In everything I do, I try to be real, kind, and creative. I'm not perfect—just a boy with big dreams, a poetic heart, and a laptop full of possibilities.</li>
+    </ul>
+    <p>So, if you're looking for someone who's passionate, creative, and ready to take on challenges, you've found him! Let's connect and explore the world of technology together.</p>
+    <p>Thanks for stopping by my portfolio!</p>
+    <p>Feel free to reach out if you have any questions or just want to chat!</p>
+  </section>
+
+  <!-- Service Section -->
+  <section id="service" class="service">
+    <h2>My Services</h2>
+    <div class="service-container">
+      <div class="service-item">
+        <h3>Web Development</h3>
+        <p>I specialize in creating clean, user-focused websites using modern web technologies like HTML, CSS, and JavaScript. Whether it's a portfolio, a blog, or a custom project, I ensure the design is responsive across devices and visually appealing with animations, hover effects, and interactive elements. I'm exploring frameworks and libraries to take my skills further, focusing on providing seamless user experiences with a personal touch. Every website I create reflects creativity, precision, and care, blending design with functionality. I also prioritize performance and accessibility to ensure that the final product is both fast and usable for everyone.</p>
+      </div>
+  
+      <div class="service-item">
+        <h3>Data Analysis</h3>
+        <p>As someone who dreams of becoming a Data Scientist, I've started analyzing small datasets using Python and tools like Pandas, NumPy, and Matplotlib. I enjoy turning raw data into meaningful insights—whether it's about academic trends or personal interests. I clean data, perform basic exploratory data analysis (EDA), and visualize it in a way that even non-tech people can understand. I also use Excel for quick summaries and pivot tables. My goal is to explore real-world problems, understand them through data, and eventually predict solutions with the help of machine learning models.</p>
+      </div>
+  
+      <div class="service-item">
+        <h3>Machine Learning (Beginner)</h3>
+        <p>I've recently started exploring machine learning—understanding how models work, how data can train a system, and how predictions can be made. I experiment with simple linear regression and classification models on small projects, building the foundation for more advanced topics. I follow a structured learning path and practice through hands-on problems, Kaggle notebooks, and YouTube tutorials. My aim is not just to learn ML but to use it meaningfully—like predicting student performance or automating repetitive tasks. This journey is still in progress, and I'm excited about where it'll take me.</p>
+      </div>
+  
+      <div class="service-item">
+        <h3>Creative Content & Poetry</h3>
+        <p>Beyond tech, I write original poetry that touches emotions. My poems often revolve around love, friendship, self-growth, and solitude. I create personalized verses for birthdays, festivals, and other special moments. This is not just a hobby—it's an expression of my inner world. Combining poetry and coding, I've even built unique greeting pages that feature animated lines and emotional verses. This creative edge helps me stand out and gives a soul to every project I do.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Work Section -->
+  <section id="work" class="work">
+    <h2>My Work</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web Development</button>
+      <button class="filter-btn" data-filter="data">Data Analysis</button>
+      <button class="filter-btn" data-filter="creative">Creative</button>
+    </div>
+    <div class="work-gallery">
+      <div class="work-item" data-category="web">
+        <img src="project1.jpg" alt="Project 1">
+        <p><strong>Portfolio Website:</strong> This is my personal digital space. Designed with HTML, CSS, and JavaScript, it showcases my journey, projects, blog, and skills. It's fully responsive, features animated navigation, and allows visitors to smoothly explore my background and offerings. Every section is customized to reflect my personality—blending functionality with aesthetic design.</p>
+      </div>
+  
+      <div class="work-item" data-category="web">
+        <img src="project2.jpg" alt="Project 2">
+        <p><strong>Class Notes Portal:</strong> A website specifically designed for GNSU students where I upload class notes, previous year question papers, and updates. This portal helps batchmates quickly access resources and contributes to collaborative learning. I used HTML, CSS, and plan to add Firebase for real-time updates. It's my way of giving back to the community.</p>
+      </div>
+  
+      <div class="work-item" data-category="data">
+        <img src="project3.jpg" alt="Project 3">
+        <p><strong>Data Analysis Project:</strong> I analyzed student performance data using Python. I performed data cleaning, calculated averages, created subject-wise charts using Matplotlib, and drew insights from patterns. This helped me practice how to handle real datasets and communicate findings effectively. It's a small but meaningful step in my Data Science journey.</p>
+      </div>
+  
+      <div class="work-item" data-category="creative">
+        <img src="project4.jpg" alt="Project 4">
+        <p><strong>Birthday Greeting Page:</strong> A one-of-a-kind webpage filled with emotions. It includes animated poems, a heartbeat animation, a photo gallery, and interactive messages. Designed with affection, it mixes HTML, CSS animations, and a touch of JavaScript magic. It's not just a gift—it's proof of how code can express feelings beautifully.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <div class="resume-content">
+      <div class="education">
+        <h3>Education</h3>
+        <ul>
+          <li>B.Tech in Computer Science - Gopal Narayan Singh University (2024 - Present)</li>
+          <li>Intermediate - Bihar School Examination Board (BSEB), focused on Mathematics and Science</li>
+        </ul>
+      </div>
+    
+      <div class="skills">
+        <h3>Skills</h3>
+        <div class="skill-category">
+          <h4>Programming Languages</h4>
+          <div class="skill-bar">
+            <span class="skill-name">C (Currently learning)</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="60"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span class="skill-name">Python</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="70"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span class="skill-name">HTML</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span class="skill-name">CSS</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span class="skill-name">JavaScript</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="65"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Web Development</h4>
+          <div class="skill-bar">
+            <span class="skill-name">Front-end responsive design</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="75"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span class="skill-name">JavaScript interactivity</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="70"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span class="skill-name">Custom UI elements</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="80"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Data Tools</h4>
+          <div class="skill-bar">
+            <span class="skill-name">Python (Pandas, NumPy, Matplotlib)</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="60"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <span class="skill-name">MS Excel</span>
+            <div class="progress-bar">
+              <div class="progress" data-width="75"></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Soft Skills</h4>
+          <ul>
+            <li>Leadership (Class Representative)</li>
+            <li>Communication</li>
+            <li>Teamwork</li>
+            <li>Project management</li>
+          </ul>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Creative Writing</h4>
+          <ul>
+            <li>Poetry</li>
+            <li>Personalized emotional content</li>
+          </ul>
+        </div>
+        
+        <div class="skill-category">
+          <h4>Languages Known</h4>
+          <ul>
+            <li>Hindi</li>
+            <li>English</li>
+            <li>Japanese (beginner)</li>
+          </ul>
+        </div>
+      </div>
+    
+      <div class="strengths">
+        <h3>Strengths</h3>
+        <p>Detail-oriented, highly curious, self-driven, emotionally intelligent, blend of logic and creativity</p>
+      </div>
+      
+      <div class="focus">
+        <h3>Current Focus</h3>
+        <p>Mastering C, exploring data structures, starting backend development, and solving real-life problems through code</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="blog">
+    <h2>My Blog</h2>
+    <div class="blog-posts">
+      <div class="blog-post">
+        <h3>My Journey as a CSE Student</h3>
+        <p class="blog-date">Published: May 15, 2024</p>
+        <p>I started from a small village with a dream to explore computers. Today, I'm learning programming and diving into real-world tech. This blog covers my transition from zero to someone who now writes code, builds projects, and helps others in the class. I share everything—from struggles with recursion to the joy of solving bugs. It's raw, real, and relatable for any beginner.</p>
+        <button class="read-more-btn">Read More</button>
+      </div>
+
+      <div class="blog-post">
+        <h3>Anime That Inspired Me</h3>
+        <p class="blog-date">Published: June 3, 2024</p>
+        <p>Characters like Naruto, Eren, and Luffy taught me values like persistence, passion, and purpose. Anime is more than just entertainment for me—it's a reflection of human emotions, relationships, and resilience. I talk about episodes that left me teary, inspired me to study, and even helped me during tough times. You'll love this if you see anime as a philosophy.</p>
+        <button class="read-more-btn">Read More</button>
+      </div>
+
+      <div class="blog-post">
+        <h3>Poetry From the Heart</h3>
+        <p class="blog-date">Published: July 22, 2024</p>
+        <p>My poems are like whispers from the soul. I write about love, friendship, loneliness, hope, and the unspoken. In this blog, I post selected pieces that have deep meaning. Some are written for special people, others are just for self-healing. If you've ever felt something deeply and couldn't say it—maybe you'll find your voice in my verses.</p>
+        <button class="read-more-btn">Read More</button>
+      </div>
+
+      <div class="blog-post">
+        <h3>How I Built the GNSU Notes Portal</h3>
+        <p class="blog-date">Published: August 10, 2024</p>
+        <p>This is the behind-the-scenes story of how I planned, designed, and built a student portal to share notes, questions, and blog updates. I explain how I structured files, added responsive elements, and plan to integrate a blog CMS. It's my proudest contribution to classmates and my biggest learning project so far.</p>
+        <button class="read-more-btn">Read More</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p>Let's connect! Whether you have a question, want to discuss a project, or simply want to share some ideas, I'd love to hear from you!</p>
+        <p>If you're looking for collaboration, need assistance with a project, or just want to chat about technology, anime, or poetry, feel free to drop a message. I'm always open to learning from others and sharing my experiences!</p>
+        
+        <div class="contact-details">
+          <p><strong>Email:</strong> <a href="mailto:kumarayush29648@gmail.com">kumarayush29648@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+919142347291">+91 9142347291</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/ayush-kumar-verma-842807274?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">Visit My LinkedIn Profile</a></p>
+          <p><strong>Social Media:</strong> You can also find me on social platforms like Twitter and Instagram.</p>
+        </div>
+      </div>
+      
+      <div class="contact-form">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+    
+    <p>Looking forward to hearing from you! Let's create, learn, and grow together.</p>
+  </section>
+
+  <!-- Footer Section -->  
+  <footer>
+    <p>&copy; 2025 Ayush | All Rights Reserved</p>
+    <p class="footer-links">
+      <a href="#" onclick="showSection('home')">Home</a> | 
+      <a href="#" onclick="showSection('about')">About</a> | 
+      <a href="#" onclick="showSection('service')">Services</a> | 
+      <a href="#" onclick="showSection('work')">Work</a> | 
+      <a href="#" onclick="showSection('contact')">Contact</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

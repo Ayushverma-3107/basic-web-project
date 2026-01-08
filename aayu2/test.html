@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Navigation</title>
+</head>
+<body>
+    <nav>
+        <a href="#" onclick="showSection('home')">Home</a>
+        <a href="#" onclick="showSection('about')">About</a>
+        <a href="#" onclick="showSection('contact')">Contact</a>
+    </nav>
+    
+    <section id="home" style="display:none;">
+        <h1>Home Section</h1>
+        <p>This is the home section</p>
+    </section>
+    
+    <section id="about" style="display:none;">
+        <h1>About Section</h1>
+        <p>This is the about section</p>
+    </section>
+    
+    <section id="contact" style="display:none;">
+        <h1>Contact Section</h1>
+        <p>This is the contact section</p>
+    </section>
+    
+    <script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => {
+                section.style.display = 'none';
+            });
+            
+            // Show the selected section
+            const selectedSection = document.getElementById(sectionId);
+            if (selectedSection) {
+                selectedSection.style.display = 'block';
+            }
+        }
+        
+        // Show home section by default
+        window.onload = function() {
+            showSection('home');
+        }
+    </script>
+</body>
+</html>

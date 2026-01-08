@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Web Design</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+
+  <!-- External Files -->
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="relative overflow-hidden text-white">
+
+  <!-- 3D Background -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- Main Container -->
+  <section class="min-h-screen flex items-center justify-center px-6">
+    <div class="max-w-4xl glass rounded-2xl p-10 shadow-xl text-center">
+      <h1 class="text-5xl md:text-6xl font-bold mb-4" id="title">Welcome to the Future</h1>
+      <p class="text-xl md:text-2xl text-gray-300 mb-6" id="subtitle">
+        A fully animated and interactive experience
+      </p>
+      <button id="btn" class="px-8 py-3 text-lg font-semibold rounded-full bg-blue-600 hover:bg-blue-700 transition-all shadow-lg hover:shadow-blue-500/50">
+        Explore Now
+      </button>
+    </div>
+  </section>
+
+</body>
+</html>
+
